@@ -16,36 +16,47 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link href="assets/css/site.css" rel="stylesheet" />
+    <link href="assets/css/site.css?v=3" rel="stylesheet" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="site-header__inner wrap">
-        <a class="brand" href="index.html" aria-label="Hayagriva Solutions home"
-          ><img src="img/HCS Logo.png" alt="Hayagriva Solutions" /></a
-        ><button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          data-menu-toggle
-        >
-          <span></span><span></span><span></span
-          ><span class="visually-hidden">Open navigation</span>
-        </button>
-        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a
-          ><a href="about.html">About</a><a href="service.html">Services</a
-          ><a href="feature.html">Why Choose Us</a
-          ><a href="calculator.html">EMI Calculator</a
-          ><a href="contact.html">Contact</a
-          ><a class="nav-cta" href="contact.html#enquiry">Get a Consultation</a>
-        </nav>
-      </div>
-    </header>
+  <div class="site-header__inner wrap">
+    <a class="brand" href="index.html" aria-label="Hayagriva Financial Services home">
+      <img src="img/HCS Logo.png" alt="Hayagriva Financial Services logo" />
+      <span class="brand__text">
+        <span class="brand__title">Hayagriva</span>
+        <span class="brand__subtitle">Financial Services</span>
+      </span>
+    </a>
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+      data-menu-toggle
+    >
+      <span></span><span></span><span></span>
+      <span class="visually-hidden">Open navigation</span>
+    </button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="feature.html">Why Choose Us</a>
+      <a href="calculator.html">EMI Calculator</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html#enquiry">Get a Consultation</a>
+    </nav>
+  </div>
+</header>
     <main id="main">
       <section class="home-hero">
+        <div class="hero-ambient" aria-hidden="true">
+          <span class="hero-ambient__orb hero-ambient__orb--one"></span>
+          <span class="hero-ambient__orb hero-ambient__orb--two"></span>
+          <span class="hero-ambient__grid"></span>
+        </div>
         <div class="wrap home-hero__grid">
           <div class="home-hero__copy" data-reveal>
             <p class="eyebrow">Welcome to Hayagriva</p>
@@ -67,12 +78,277 @@
             </div>
           </div>
           <div class="home-hero__art" data-reveal>
-            <img
-              src="img/carousel-1.jpg"
-              alt="Home mortgage model and the word mortgage beside a hand"
-              fetchpriority="high"
-              decoding="async"
-            />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 640 480"
+              width="640"
+              height="480"
+              role="img"
+              aria-label="Animated 3D financial growth chart with upward trajectory arrow and security lock"
+            >
+              <defs>
+                <!-- Soft Studio Background & Ambient Glows -->
+                <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F8FAFC" />
+                  <stop offset="55%" stop-color="#EEF3F6" />
+                  <stop offset="100%" stop-color="#E2E8F0" />
+                </linearGradient>
+
+                <radialGradient id="ambientTeal" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#0D9488" stop-opacity="0.16" />
+                  <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
+                </radialGradient>
+
+                <radialGradient id="ambientSlate" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#364958" stop-opacity="0.14" />
+                  <stop offset="100%" stop-color="#364958" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- 3D Bar Gradients (Front, Side Extrusion & Top Specular Cap) -->
+                <linearGradient id="bar1Front" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#94A3B8" />
+                  <stop offset="100%" stop-color="#64748B" />
+                </linearGradient>
+                <linearGradient id="bar1Side" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#64748B" />
+                  <stop offset="100%" stop-color="#475569" />
+                </linearGradient>
+
+                <linearGradient id="bar2Front" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#4B6578" />
+                  <stop offset="100%" stop-color="#364958" />
+                </linearGradient>
+                <linearGradient id="bar2Side" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#364958" />
+                  <stop offset="100%" stop-color="#1E293B" />
+                </linearGradient>
+
+                <linearGradient id="bar3Front" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#14B8A6" />
+                  <stop offset="50%" stop-color="#0D9488" />
+                  <stop offset="100%" stop-color="#0F766E" />
+                </linearGradient>
+                <linearGradient id="bar3Side" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#0F766E" />
+                  <stop offset="100%" stop-color="#115E59" />
+                </linearGradient>
+
+                <!-- Upward Trajectory Arrow Gradient -->
+                <linearGradient id="arrowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#364958" />
+                  <stop offset="55%" stop-color="#0D9488" />
+                  <stop offset="100%" stop-color="#14B8A6" />
+                </linearGradient>
+
+                <!-- Metallic 3D Padlock Gradients -->
+                <linearGradient id="lockBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#475569" />
+                  <stop offset="50%" stop-color="#364958" />
+                  <stop offset="100%" stop-color="#1E293B" />
+                </linearGradient>
+                <linearGradient id="lockShackle" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#CBD5E1" />
+                  <stop offset="45%" stop-color="#94A3B8" />
+                  <stop offset="100%" stop-color="#475569" />
+                </linearGradient>
+
+                <!-- Soft Drop Shadows -->
+                <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="135%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.10" />
+                </filter>
+                <filter id="barShadow" x="-20%" y="-10%" width="140%" height="130%">
+                  <feDropShadow dx="6" dy="10" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.14" />
+                </filter>
+                <filter id="arrowGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0D9488" flood-opacity="0.32" />
+                </filter>
+              </defs>
+
+              <style>
+                /* Sequential Bar Growth from Baseline (y = 372) */
+                .hero-svg-bar-group {
+                  transform-box: view-box;
+                  transform-origin: 0px 372px;
+                  will-change: transform, opacity;
+                }
+                .hero-svg-bar-1 {
+                  animation: heroGrowBar 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+                }
+                .hero-svg-bar-2 {
+                  animation: heroGrowBar 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+                }
+                .hero-svg-bar-3 {
+                  animation: heroGrowBar 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+                }
+
+                @keyframes heroGrowBar {
+                  0% {
+                    transform: scaleY(0.06);
+                    opacity: 0;
+                  }
+                  100% {
+                    transform: scaleY(1);
+                    opacity: 1;
+                  }
+                }
+
+                /* Curved Arrow Path Draw */
+                .hero-svg-curve {
+                  stroke-dasharray: 420;
+                  stroke-dashoffset: 420;
+                  animation: heroDrawCurve 1.35s cubic-bezier(0.25, 1, 0.35, 1) 0.3s forwards;
+                }
+
+                @keyframes heroDrawCurve {
+                  to {
+                    stroke-dashoffset: 0;
+                  }
+                }
+
+                /* Arrowhead Reveal at Tip of Curve */
+                .hero-svg-head {
+                  opacity: 0;
+                  transform-box: fill-box;
+                  transform-origin: center;
+                  animation: heroPopArrowHead 0.4s cubic-bezier(0.22, 1, 0.36, 1) 1.45s forwards;
+                }
+
+                @keyframes heroPopArrowHead {
+                  0% {
+                    opacity: 0;
+                    transform: scale(0.4);
+                  }
+                  100% {
+                    opacity: 1;
+                    transform: scale(1);
+                  }
+                }
+
+                /* Floating Security Lock & Portfolio Summary Card */
+                .hero-svg-float-slow {
+                  animation: heroFloatGentle 6s ease-in-out infinite;
+                }
+                .hero-svg-float-delayed {
+                  animation: heroFloatGentle 7s ease-in-out 1.2s infinite;
+                }
+                .hero-svg-ambient-pulse {
+                  animation: heroPulseOrb 8s ease-in-out infinite alternate;
+                }
+
+                @keyframes heroFloatGentle {
+                  0%, 100% { transform: translateY(0px); }
+                  50% { transform: translateY(-6px); }
+                }
+
+                @keyframes heroPulseOrb {
+                  0% { transform: scale(0.96); opacity: 0.75; }
+                  100% { transform: scale(1.06); opacity: 1; }
+                }
+
+                @media (prefers-reduced-motion: reduce) {
+                  .hero-svg-bar-1,
+                  .hero-svg-bar-2,
+                  .hero-svg-bar-3,
+                  .hero-svg-curve,
+                  .hero-svg-head,
+                  .hero-svg-float-slow,
+                  .hero-svg-float-delayed,
+                  .hero-svg-ambient-pulse {
+                    animation: none !important;
+                    opacity: 1 !important;
+                    transform: none !important;
+                    stroke-dashoffset: 0 !important;
+                  }
+                }
+              </style>
+
+              <!-- Canvas Background -->
+              <rect width="640" height="480" rx="22" fill="url(#bgCanvas)" />
+
+              <!-- Ambient Background Orbs -->
+              <circle class="hero-svg-ambient-pulse" cx="465" cy="145" r="145" fill="url(#ambientTeal)" />
+              <circle class="hero-svg-ambient-pulse" cx="155" cy="340" r="130" fill="url(#ambientSlate)" />
+
+              <!-- Subtle Dashboard Grid Lines -->
+              <g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6" opacity="0.65">
+                <line x1="68" y1="132" x2="430" y2="132" />
+                <line x1="68" y1="192" x2="430" y2="192" />
+                <line x1="68" y1="252" x2="430" y2="252" />
+                <line x1="68" y1="312" x2="430" y2="312" />
+              </g>
+
+              <!-- Realistic Ground Plane / Baseline -->
+              <line x1="58" y1="372" x2="442" y2="372" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" />
+              <ellipse cx="235" cy="382" rx="175" ry="9" fill="#0F172A" opacity="0.06" />
+
+              <!-- BAR 1: Foundation / Initial Capital (3D Extruded) -->
+              <g class="hero-svg-bar-group hero-svg-bar-1" filter="url(#barShadow)">
+                <rect x="92" y="256" width="56" height="116" rx="6" fill="url(#bar1Front)" />
+                <polygon points="148,256 162,246 162,362 148,372" fill="url(#bar1Side)" />
+                <polygon points="92,256 106,246 162,246 148,256" fill="#CBD5E1" />
+                <rect x="96" y="260" width="6" height="106" rx="3" fill="#FFFFFF" opacity="0.22" />
+              </g>
+
+              <!-- BAR 2: Structured Growth (3D Extruded) -->
+              <g class="hero-svg-bar-group hero-svg-bar-2" filter="url(#barShadow)">
+                <rect x="192" y="204" width="56" height="168" rx="6" fill="url(#bar2Front)" />
+                <polygon points="248,204 262,194 262,362 248,372" fill="url(#bar2Side)" />
+                <polygon points="192,204 206,194 262,194 248,204" fill="#64748B" />
+                <rect x="196" y="208" width="6" height="158" rx="3" fill="#FFFFFF" opacity="0.18" />
+              </g>
+
+              <!-- BAR 3: Peak Financial Performance (3D Extruded Teal) -->
+              <g class="hero-svg-bar-group hero-svg-bar-3" filter="url(#barShadow)">
+                <rect x="292" y="142" width="56" height="230" rx="6" fill="url(#bar3Front)" />
+                <polygon points="348,142 362,132 362,362 348,372" fill="url(#bar3Side)" />
+                <polygon points="292,142 306,132 362,132 348,142" fill="#5EEAD4" />
+                <rect x="296" y="146" width="6" height="220" rx="3" fill="#FFFFFF" opacity="0.28" />
+              </g>
+
+              <!-- Curved Upward Growth Trajectory Arrow -->
+              <g filter="url(#arrowGlow)">
+                <path
+                  class="hero-svg-curve"
+                  d="M 86 226 C 155 198, 205 178, 255 134 C 302 92, 348 74, 412 72"
+                  fill="none"
+                  stroke="url(#arrowGrad)"
+                  stroke-width="6.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="hero-svg-head"
+                  d="M 396 58 L 418 72 L 397 87"
+                  fill="none"
+                  stroke="#14B8A6"
+                  stroke-width="6.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+
+              <!-- 3D Realistic Financial Security Padlock -->
+              <g class="hero-svg-float-slow" transform="translate(432, 148)" filter="url(#cardShadow)">
+                <circle cx="44" cy="48" r="54" fill="#FFFFFF" opacity="0.88" stroke="#E2E8F0" stroke-width="1.5" />
+                <path d="M 27 42 V 28 A 17 17 0 0 1 61 28 V 42" fill="none" stroke="url(#lockShackle)" stroke-width="7.5" stroke-linecap="round" />
+                <rect x="18" y="40" width="52" height="42" rx="10" fill="url(#lockBody)" />
+                <rect x="20" y="41" width="48" height="3" rx="1.5" fill="#94A3B8" opacity="0.45" />
+                <circle cx="44" cy="57" r="4.5" fill="#5EEAD4" />
+                <path d="M 42.2 60 L 45.8 60 L 46.8 69 L 41.2 69 Z" fill="#5EEAD4" />
+              </g>
+
+              <!-- Glassmorphic Financial Advisory Card (Bottom-Right) -->
+              <g class="hero-svg-float-delayed" transform="translate(382, 278)" filter="url(#cardShadow)">
+                <rect x="0" y="0" width="214" height="112" rx="16" fill="#FFFFFF" fill-opacity="0.96" stroke="#E2E8F0" stroke-width="1.5" />
+                <circle cx="30" cy="32" r="14" fill="#CCFBF1" />
+                <path d="M 24 32.5 L 28.2 36.5 L 36.5 28" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="54" y="22" width="96" height="8" rx="4" fill="#364958" />
+                <rect x="54" y="36" width="64" height="6" rx="3" fill="#94A3B8" />
+                <line x1="18" y1="58" x2="196" y2="58" stroke="#EEF3F6" stroke-width="1.5" />
+                <rect x="18" y="72" width="178" height="8" rx="4" fill="#EEF3F6" />
+                <rect x="18" y="72" width="132" height="8" rx="4" fill="#0D9488" />
+                <rect x="18" y="88" width="88" height="6" rx="3" fill="#CBD5E1" />
+              </g>
+            </svg>
           </div>
         </div>
         <div class="wrap hero-lower">
@@ -81,7 +357,80 @@
             >Learn about Hayagriva <span aria-hidden="true">→</span></a
           >
         </div>
-      </section><section class="home-stats" aria-label="Hayagriva at a glance"><div class="wrap"><div class="facts-row"><div><span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M16 3.2a4 4 0 0 1 0 7.6M18 14a5 5 0 0 1 4 5v2"/></svg></span><strong data-count-up data-target="1234" aria-label="1234">0</strong><span>Happy Clients</span></div><div><span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></span><strong data-count-up data-target="1234" aria-label="1234">0</strong><span>Projects Completed</span></div><div><span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M17 8v6M14 11h6"/></svg></span><strong data-count-up data-target="1234" aria-label="1234">0</strong><span>Dedicated Staff</span></div><div><span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1 9 4.5-2.5 4.5 2.5-1-9"/></svg></span><strong data-count-up data-target="1234" aria-label="1234">0</strong><span>Awards Achieved</span></div></div></div></section>
+      </section>
+      <section class="home-stats" aria-label="Hayagriva at a glance">
+        <div class="wrap">
+          <div class="facts-row">
+            <div>
+              <span class="stat-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="9" cy="7" r="4" />
+                  <path
+                    d="M2 21v-2a7 7 0 0 1 14 0v2M16 3.2a4 4 0 0 1 0 7.6M18 14a5 5 0 0 1 4 5v2"
+                  /></svg></span
+              ><strong data-count-up data-target="1234" aria-label="1234"
+                >0</strong
+              ><span>Happy Clients</span>
+            </div>
+            <div>
+              <span class="stat-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m5 12 4 4L19 6" /></svg></span
+              ><strong data-count-up data-target="1234" aria-label="1234"
+                >0</strong
+              ><span>Projects Completed</span>
+            </div>
+            <div>
+              <span class="stat-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="9" cy="7" r="4" />
+                  <path
+                    d="M2 21v-2a7 7 0 0 1 14 0v2M17 8v6M14 11h6"
+                  /></svg></span
+              ><strong data-count-up data-target="1234" aria-label="1234"
+                >0</strong
+              ><span>Dedicated Staff</span>
+            </div>
+            <div>
+              <span class="stat-icon" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="8" r="5" />
+                  <path d="m8.5 12-1 9 4.5-2.5 4.5 2.5-1-9" /></svg></span
+              ><strong data-count-up data-target="1234" aria-label="1234"
+                >0</strong
+              ><span>Awards Achieved</span>
+            </div>
+          </div>
+        </div>
+      </section>
       <section class="section section--paper">
         <div class="wrap intro-grid">
           <div>
@@ -235,7 +584,6 @@
           </div>
         </div>
       </section>
-      
       <section class="section section--paper">
         <div class="wrap cta-band">
           <div>
@@ -250,51 +598,69 @@
       </section>
     </main>
     <footer class="site-footer">
-<div class="wrap footer-grid">
-<div class="footer-brand">
-<a href="index.html" class="brand brand--footer" aria-label="Hayagriva Solutions home"><img src="img/HCS Logo.png" alt="Hayagriva Solutions" /></a>
-<p>Hayagriva Consultancy Services</p>
-</div>
-<div>
-<h2>Services</h2>
-<ul class="footer-links">
-<li><a href="service.html">All Services</a></li>
-<li><a href="service.html#financial-consultancy">Financial Consultancy</a></li>
-<li><a href="service.html#home-loans">Home Loans</a></li>
-<li><a href="service.html#business-loans">Business Loans</a></li>
-<li><a href="service.html#mortgage-loans">Mortgage Loans</a></li>
-<li><a href="service.html#cash-investment">Cash Investment Services</a></li>
-</ul>
-</div>
-<div>
-<h2>Helpful Links</h2>
-<ul class="footer-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="service.html">Services</a></li>
-<li><a href="feature.html">Why Choose Us</a></li>
-<li><a href="calculator.html">EMI Calculator</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-</div>
-<div>
-<h2>Contact Details</h2>
-<p class="footer-address">Hayagriva Consultancy Services<br />Anna Nagar East, Chennai - 600102.</p>
-<div class="footer-contact">
-<a href="tel:+919841008752">+91 98410 08752</a>
-<a href="tel:+918754008752">+91 87540 08752</a>
-<a href="mailto:admin@hayagrivasolutions.com">admin@hayagrivasolutions.com</a>
-</div>
-</div>
-</div>
-<div class="wrap footer-bottom">
-<p>&copy; Hayagriva Consultancy Services. All rights reserved.</p>
-<nav class="footer-legal" aria-label="Legal">
-<a href="privacy-policy.html">Privacy Policy</a>
-<a href="terms-and-conditions.html">Terms and Conditions</a>
-</nav>
-</div>
-</footer>
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a
+            href="index.html"
+            class="brand brand--footer"
+            aria-label="Hayagriva Solutions home"
+            ><img src="img/HCS Logo.png" alt="Hayagriva Solutions"
+          /></a>
+          <p>Hayagriva Consultancy Services</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul class="footer-links">
+            <li><a href="service.html">All Services</a></li>
+            <li>
+              <a href="service.html#financial-consultancy"
+                >Financial Consultancy</a
+              >
+            </li>
+            <li><a href="service.html#home-loans">Home Loans</a></li>
+            <li><a href="service.html#business-loans">Business Loans</a></li>
+            <li><a href="service.html#mortgage-loans">Mortgage Loans</a></li>
+            <li>
+              <a href="service.html#cash-investment"
+                >Cash Investment Services</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Helpful Links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="feature.html">Why Choose Us</a></li>
+            <li><a href="calculator.html">EMI Calculator</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact Details</h2>
+          <p class="footer-address">
+            Hayagriva Consultancy Services<br />Anna Nagar East, Chennai -
+            600102.
+          </p>
+          <div class="footer-contact">
+            <a href="tel:+919841008752">+91 98410 08752</a>
+            <a href="tel:+918754008752">+91 87540 08752</a>
+            <a href="mailto:admin@hayagrivasolutions.com"
+              >admin@hayagrivasolutions.com</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>&copy; Hayagriva Consultancy Services. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms and Conditions</a>
+        </nav>
+      </div>
+    </footer>
     <script src="assets/js/site.js" defer></script>
   </body>
 </html>
