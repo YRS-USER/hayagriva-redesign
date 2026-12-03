@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Estimate a monthly repayment with the Hayagriva EMI calculator."
+    />
+    <meta name="theme-color" content="#FBF9F4" />
+    <title>EMI Calculator | Hayagriva Solutions</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/css/site.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__inner wrap">
+        <a class="brand" href="index.html" aria-label="Hayagriva Solutions home"
+          ><img src="img/HCS Logo.png" alt="Hayagriva Solutions" /></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+          data-menu-toggle
+        >
+          <span></span><span></span><span></span
+          ><span class="visually-hidden">Open navigation</span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="service.html">Services</a
+          ><a href="feature.html">Why Choose Us</a
+          ><a href="calculator.html" aria-current="page">EMI Calculator</a
+          ><a href="contact.html">Contact</a
+          ><a class="nav-cta" href="contact.html#enquiry"
+            >Get a Consultation</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero page-hero--calculator">
+        <div class="wrap page-hero__grid">
+          <div class="page-hero__inner">
+            <p class="eyebrow">Planning Tool</p>
+            <h1>EMI Calculator</h1>
+            <p class="page-hero__intro">
+              Use this calculator to estimate a monthly loan repayment. Enter
+              the amount, interest rate and tenure from the lender’s offer.
+            </p>
+          </div>
+          <div class="page-hero__visual">
+            <img
+              src="assets/images/calculator-hero.jpg"
+              alt="Calculator page financial planning hero image"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap calculator-layout">
+          <div class="calculator-form" data-reveal>
+            <label for="loan-amount">Loan Amount (₹)</label
+            ><input
+              id="loan-amount"
+              type="number"
+              min="10000"
+              max="100000000"
+              step="10000"
+              value="2500000"
+            /><label for="interest-rate">Interest Rate (% p.a.)</label
+            ><input
+              id="interest-rate"
+              type="number"
+              min="0.1"
+              max="40"
+              step="0.1"
+              value="9"
+            /><label for="loan-tenure">Tenure (years)</label
+            ><input
+              id="loan-tenure"
+              type="number"
+              min="1"
+              max="40"
+              step="1"
+              value="15"
+            /><button
+              class="button button--primary"
+              type="button"
+              data-calculate
+            >
+              Calculate EMI
+            </button>
+          </div>
+          <div class="calculator-result" aria-live="polite" data-reveal>
+            <p class="eyebrow">Estimated monthly instalment</p>
+            <output id="emi-result">₹—</output>
+            <p id="emi-breakdown">
+              Enter your loan details to see an estimate.
+            </p>
+            <a class="button button--outline" href="contact.html#enquiry"
+              >Proceed with Enquiry</a
+            >
+            <p class="disclaimer">
+              Illustrative estimate only. The lender sets the final rate,
+              eligibility, fees and repayment terms.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a href="index.html" class="brand brand--footer" aria-label="Hayagriva Solutions home"><img src="img/HCS Logo.png" alt="Hayagriva Solutions" /></a>
+<p>Hayagriva Consultancy Services</p>
+</div>
+<div>
+<h2>Services</h2>
+<ul class="footer-links">
+<li><a href="service.html">All Services</a></li>
+<li><a href="service.html#financial-consultancy">Financial Consultancy</a></li>
+<li><a href="service.html#home-loans">Home Loans</a></li>
+<li><a href="service.html#business-loans">Business Loans</a></li>
+<li><a href="service.html#mortgage-loans">Mortgage Loans</a></li>
+<li><a href="service.html#cash-investment">Cash Investment Services</a></li>
+</ul>
+</div>
+<div>
+<h2>Helpful Links</h2>
+<ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="feature.html">Why Choose Us</a></li>
+<li><a href="calculator.html">EMI Calculator</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h2>Contact Details</h2>
+<p class="footer-address">Hayagriva Consultancy Services<br />Anna Nagar East, Chennai - 600102.</p>
+<div class="footer-contact">
+<a href="tel:+919841008752">+91 98410 08752</a>
+<a href="tel:+918754008752">+91 87540 08752</a>
+<a href="mailto:admin@hayagrivasolutions.com">admin@hayagrivasolutions.com</a>
+</div>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<p>&copy; Hayagriva Consultancy Services. All rights reserved.</p>
+<nav class="footer-legal" aria-label="Legal">
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-and-conditions.html">Terms and Conditions</a>
+</nav>
+</div>
+</footer>
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>
